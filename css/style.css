@@ -1,0 +1,146 @@
+* {
+    box-sizing: border-box;
+}
+body {
+     font-family: "Karla", sans-serif;
+     margin: 0;
+     background-color: #E6EFF5;
+    
+    
+}
+
+main {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     width: 100vw;
+     height: 100vh;
+}
+
+
+.cards {
+display: flex;
+ width: 635px;
+ flex-wrap: wrap;
+ 
+}
+.cards .join {
+background-color: #fff;
+padding: 40px;
+width: 100%;
+border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+
+
+ 
+}
+.cards .join h2 {
+color: #2AB3B1;
+font-size: 24px;
+letter-spacing: -0.25px;
+line-height: 115%;
+font-weight: bold;
+margin-bottom: 0;
+
+}
+.cards .join p {
+    line-height: 165%;
+    letter-spacing: -0.5px;
+    color: #9AA7BE;
+    font-size: 16px;
+    margin-bottom: 0;
+
+
+}
+.cards .join h3 {
+color: #C0DF33;
+font-size: 18px;
+letter-spacing: -0.25px;
+line-height: 115%;
+margin-bottom: 0;
+}
+.cards .subs {
+background-color: #2AB3B1;
+color: #fff;
+padding: 40px;
+width: 50%;
+border-bottom-left-radius: 8px;
+}
+.cards .subs h3 {
+font-size: 18px;
+letter-spacing: -0.25px;
+line-height: 115%;
+margin: 0 auto;
+
+}
+.cards .subs h2 {
+font-size: 32px;
+letter-spacing: -0.4px;
+line-height: 115%;
+margin: 0;
+margin-top: 15px;
+
+}
+.cards .subs p {
+    margin-top: 10px;
+    margin-bottom: 40px;
+}
+.cards .subs .price {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+}
+.cards .subs  span {
+    font-size: 16px;
+letter-spacing: -0.5px;
+line-height: 165%;
+opacity: 50%;
+margin-top: 10px;
+}
+.cards .why{
+background-color: #4ABFBD;
+color: #fff;
+padding: 40px;
+width: 50%;
+
+  border-bottom-right-radius: 8px;
+
+}
+.cards .why h3 {
+    font-size: 18px;
+letter-spacing: -0.25px;
+line-height: 115%;
+}
+.cards .why p {
+    font-size: 14px;
+line-height: 145%;
+opacity: 75%;
+text-align: left;
+width: 238px;
+}
+.cards .subs button{
+    display: block;
+ color: #fff;
+ background-color: #C0DF33;
+ padding: 8px;
+ border-radius: 5px;
+ margin: 0 auto;
+ width: 100%;
+ border: none;
+ cursor: pointer;
+}
+@media (max-width:768px ) {
+    .cards {
+      flex-direction: column; 
+      margin: 25px 25px; 
+    }
+    .cards .why {
+        width: 100%;
+        border-bottom-left-radius: 8px;
+    }
+     .cards .subs {
+        width: 100%;
+        border-bottom-left-radius: 0;
+    }
+}
